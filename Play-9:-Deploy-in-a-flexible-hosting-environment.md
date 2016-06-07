@@ -81,4 +81,5 @@ The impact would be minimal to non-existent if the available appropriate deploym
 Various types of data redundancy are offered across the block and object storage environments. A catastrophic data loss is a very unlikely event if the proper services and capabilities are utilized.
 
 **How often do you need to contact a person from your hosting provider to get resources or to fix an issue?**
-                                                                                                                                                Support is available via chat and telephone 24x365.
+
+Support is available via chat and telephone 24x365.
