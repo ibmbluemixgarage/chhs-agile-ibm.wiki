@@ -26,3 +26,37 @@ As noted above, we developed user stories and an empathy map based on our use ca
 **As the digital service is being built, regularly test it with potential users to ensure it meets people’s needs**
 
 Once we developed the user interfaces and had some running code, we iteratively tested it with our users (IBM SMEs) to ensure we were on the right track.
+
+## Key Questions
+
+**Who are your primary users?**
+
+Rachel, the single mother of Molly who has learning challenges and Francis, the caseworker covering Rachel and Molly.
+
+**What user needs will this service address?**
+
+This service will help Rachel locate nearby agencies, contact information, special skills and current openings that will care for her daugther, Molly, in a timely manner.
+
+**Why does the user want or need this service?**
+
+Rachel is a very busy single mother who wants to provide the best care for Molly possible.
+
+**Which people will have the most difficulty with the service?**
+
+People with restricted or no access to mobile devices or personal computers and people with no or limited English language skills
+
+**Which research methods were used?**
+
+We used interviewed IBM SMEs with extensive knowledge and experience working with numerous social service agencies.  We were able to build on their experience when we built our empathy map and user stories.
+
+**What were the key findings?**
+
+Rachel was having challenges finding and obtaining appropriate nearby services for Molly in a timely manner as well as getting approvals to use those services.
+
+**How were the findings documented? Where can future team members access the documentation?**
+
+We documented our findings in a use case and in the Mural tool (empathy maps and user stories).
+
+**How often are you testing with real people?**
+
+We tested our app with real people at least once daily and usually more often during the prototype development period.
