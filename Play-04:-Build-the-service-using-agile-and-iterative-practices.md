@@ -8,7 +8,7 @@ We built the MVP for this prototype in approximately 3 weeks.
 As the design and code matured, we conducted multiple usability tests with our users (IBM SMEs). See the following links that show us testing the app:
 * [Usability Testing 1](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/usability-testing/Michelle%20Usability%20Testing%202.JPG) (image)
 * [Usability Testing 2](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/usability-testing/Michelle%20Usability%20Testing%203.JPG) (image)
-* Usability Testing 3 (large video file)
+* [Usability Testing 3](https://www.youtube.com/watch?v=Dp6LT2MdaPI) (large video file)
 
 **Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools**
 
