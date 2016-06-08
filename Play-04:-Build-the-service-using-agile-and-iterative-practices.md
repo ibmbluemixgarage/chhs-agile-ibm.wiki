@@ -8,7 +8,7 @@ We built the MVP for this prototype in approximately 3 weeks.
 As the design and code matured, we conducted multiple usability tests with our users (IBM SMEs). See the following links that show us testing the app:
 * [Usability Testing 1](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/usability-testing/Michelle%20Usability%20Testing%202.JPG) (image)
 * [Usability Testing 2](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/usability-testing/Michelle%20Usability%20Testing%203.JPG) (image)
-* [Usability Testing 3](https://www.youtube.com/watch?v=Dp6LT2MdaPI) (large video file)
+* Usability Testing 3 (large video file)
 
 **Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools**
 
@@ -31,15 +31,15 @@ As the design and code matured for this prototype, we added features and design 
 
 **Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog”**
 
-We used the Sprintly (sprint.ly) tool to prioritize and manage the backlogs.
+We used the [Sprintly](http://sprint.ly/) tool to prioritize and manage the backlogs.
 
 **Use a source code version control system**
 
-We used Enterprise Github as the version control system.
+We used Github as the version control system.
 
 **Give the entire project team access to the issue tracker and version control system**
 
-The entire team had access to the Mural and Sprintly tools during the course of the project.
+The entire team had access to the Mural, Sprintly and Github tools during the course of the project.
 
 **Use code reviews to ensure quality**
 
