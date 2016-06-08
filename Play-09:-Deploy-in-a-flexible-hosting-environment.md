@@ -1,7 +1,7 @@
 ## Checklist
 **Resources are provisioned on demand**
 
-Once cores, storage, and RAM are selected, The Bluemix/Softlayer automated provisioning system will deploy your virtual server within 5 to 15 minutes. Virtual servers ordered with monthly billing also include 250GB of outbound public bandwidth at no additional cost.
+The Bluemix/Softlayer automated provisioning system will deploy virtual servers within 5 to 15 minutes. Virtual servers ordered with monthly billing also include 250GB of outbound public bandwidth at no additional cost.
 
 **Resources scale based on real-time user demand**
 
@@ -13,7 +13,7 @@ Every offering on the Bluemix/Softlayer platform—from servers and storage to f
 
 **Resources are available in multiple regions**
 
-Bluemix is available across more than 25 IBM data centers around the world and in any data center of yours. Pick and choose any combination of deployment models to optimize your apps and services for performance, regulatory considerations, cost, and scale. 
+Bluemix is available across more than [25 IBM data centers around the world](https://github.com/ibmbluemixgarage/chhs-agile-ibm/blob/master/supporting-evidence/bluemix-garage/Bluemix-Softlayer%20Datacenters.jpg) and in any data center of yours. Pick and choose any combination of deployment models to optimize your apps and services for performance, regulatory considerations, cost, and scale. 
 
 Bluemix/SoftLayer has two data centers reserved for government workloads. These facilities are isolated from SoftLayer’s general data centers and connected by an independent high-speed private network.
 
@@ -21,7 +21,7 @@ SoftLayer data centers are built to meet the privacy and security controls requi
 
 **We only pay for resources we use**
 
-Billing for resources used is on an hourly or monthly basis, based on usage.
+Billing for resources used on Bluemix/Softlayer is on an hourly or monthly basis, based on usage.
 
 **Static assets are served through a content delivery network**
 
