@@ -16,7 +16,7 @@ The navigation bar is used as a way finder by using color changes. We also added
 
 **Follow accessibility best practices to ensure all people can use the service**
 
-High contrast colors and a small color palette are used to maintain accessibility. See some more advanced design mock-ups [here](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/design-sketches/CHHS%20Mocks%20v2.3.pdf).
+High contrast colors and a small color palette are used to maintain accessibility. See a more advanced design mockup [here](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/design-sketches/CHHS%20Mocks%20v2.3.pdf).
 
 **Provide users with a way to exit and return later to complete the process**
 
