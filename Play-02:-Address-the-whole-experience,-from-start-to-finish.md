@@ -7,7 +7,7 @@ For more information, see:
 * [IBM Design](http://www.ibm.com/design/)
 * [IBM Bluemix Garage](https://www.ibm.com/cloud-computing/bluemix/garage/)
 
-For the purposes of this prototype, we created a [use case](https://github.com/ibmbluemixgarage/chhs-agile-ibm/blob/master/supporting-evidence/bluemix-garage/ADPQ%20Use%20Case%20Development.pdf) and a [journey map](https://github.com/ibmbluemixgarage/chhs-agile-ibm/blob/master/supporting-evidence/mural-images/The%20Development%20Journey.jpg) to reflect the use case as well as personas, empathy maps and user stories.
+For the purposes of this prototype, we created a [use case](https://github.com/ibmbluemixgarage/chhs-agile-ibm/blob/master/supporting-evidence/bluemix-garage/ADPQ%20Use%20Case%20Development.pdf) and a [journey map](https://github.com/ibmbluemixgarage/chhs-agile-ibm/blob/master/supporting-evidence/mural-images/The%20Development%20Journey.jpg) to guide design and development as well as personas, empathy maps and user stories.
 
 ## Checklist
 **Understand the different points at which people will interact with the service – both online and in person**
