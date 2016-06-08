@@ -5,7 +5,10 @@ We built the MVP for this prototype in approximately 3 weeks.
 
 **Run usability tests frequently to see how well the service works and identify improvements that should be made**
 
-As the design and code matured, we conducted multiple usability tests with our users (IBM SMEs).
+As the design and code matured, we conducted multiple usability tests with our users (IBM SMEs). See the following links that show us testing the app:
+* [Usability Testing 1](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/usability-testing/Michelle%20Usability%20Testing%202.JPG) (image)
+* [Usability Testing 2](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/usability-testing/Michelle%20Usability%20Testing%203.JPG) (image)
+* Usability Testing 3 (large video file)
 
 **Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools**
 
@@ -13,7 +16,14 @@ We used a variety of tools and techniques to communicate closely with each other
 
 **Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners**
 
-Our team consisted of 6 core members: a product manager, a technical architect, a front-end developer, a back-end developer, and two interaction designers. We used collaboration tools to cross organizational layers and minimize impact.
+Our team consisted of 6 core members: a product manager, a technical architect, a front-end developer, a back-end developer, and two interaction designers. We used collaboration tools to cross organizational layers and minimize impact. See the following links for personas of the team members built in the Mural tool:
+* [Product Manager](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Team%20Personas%20-%20Mary%20Sara%20-%20Product%20Manager.jpg)
+* [Technical Architect](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Team%20Personas%20-%20Mark%20-%20Technical%20Architect.jpg)
+* [Front-End Web Developer](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Team%20Personas%20-%20Marlena%20-%20FrontEnd%20Web%20Developer.jpg)
+* [Back-End Web Developer](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Team%20Personas%20-%20Ankita%20-%20BackEnd%20Web%20Developer.jpg)
+* [Visual Designer - Sketches](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Team%20Personas%20-%20Joshua%20-%20Visual%20Designer.jpg)
+* [Visual Designer - Mockups](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Team%20Personas%20-%20Adam%20-%20Visual%20Designer.jpg)
+
 
 **Release features and improvements multiple times each month**
 
