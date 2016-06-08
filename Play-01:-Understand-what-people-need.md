@@ -12,11 +12,14 @@ Given the limited scope of this prototype effort, we used the IBM SME's expertis
 
 **Test prototypes of solutions with real people, in the field if possible**
 
-We iteratively tested the prototype with the IBM SMEs acting as our users.
+We iteratively tested the prototype with the IBM SMEs acting as our users.                                    Please see:
+* [Mary-Sara's Persona](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Team%20Personas%20-%20Mary%20Sara%20-%20Product%20Manager.jpg)
+* [Rena's Persona](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Team%20Personas%20-%20Rena%20-%20Subject%20Matter%20Expert.jpg)
+* [Michael's Persona](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Team%20Personas%20-%20Michael%20-%20Subject%20Matter%20Expert.jpg)
 
 **Document the findings about user goals, needs, behaviors, and preferences**
 
-We documented our findings about our users in an empathy map using the Mural tool.
+We documented our findings about our users in an empathy map using the [Mural Tool](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/ADPQ%20Teamroom%20in%20Mural.jpg).
 
 **Share findings with the team and agency leadership**
 
@@ -46,7 +49,7 @@ Rachel is a very busy single mother who wants to provide the best care for Molly
 
 **Which people will have the most difficulty with the service?**
 
-People with restricted or no access to mobile devices or personal computers and people with no or limited English language skills
+People with restricted or no access to mobile devices or personal computers and people with no or limited English language skills.
 
 **Which research methods were used?**
 
