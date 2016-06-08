@@ -4,6 +4,8 @@ This wiki contains the supporting evidence that IBM followed, to the extent poss
 
 Please see the [overview presentation](https://github.com/ibmbluemixgarage/angular-healthcare/tree/master/supporting-evidence/CHHS ADPQ RFI Agile DevOps - IBM Story v4.pdf) for a summary of how we built this prototype.
 
-To navigate to a particular play, please use the sidebar to the right.
+To navigate to a particular play and our response thereto, please use the sidebar to the right. Note there are specific links to artifacts produced in this prototype effort.
+
+To view all the supplemental artifacts we produced which document our collaboration, design and coding efforts in building this prototype, please feel free to click on the "code" tab in the navigation bar, then on the "supporting-evidence" folder (directory) and its related sub-folders.
 
 Thank you for reviewing our work.
