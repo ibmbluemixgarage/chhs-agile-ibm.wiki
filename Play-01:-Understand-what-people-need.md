@@ -5,7 +5,7 @@ Given the limited scope of this prototype we enlisted IBM Subject Matter Experts
 
 **Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent**
 
-Given the limited scope of this prototype effort, we used the IBM SME's expertise and knowledge to define users goals, needs and behaviors in developing user stories and our empathy map.
+Given the limited scope of this prototype effort, we used the IBM SME's expertise and knowledge to define users goals, needs and behaviors in developing user stories and our [empathy map](/angular-healthcare/supporting-evidence/mural-images/Empathy Map - Rachel.jpg).
 
 **Test prototypes of solutions with real people, in the field if possible**
 
