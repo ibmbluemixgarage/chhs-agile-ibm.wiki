@@ -12,7 +12,7 @@ As the design and code matured, we conducted multiple usability tests with our u
 
 **Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools**
 
-We used a variety of tools and techniques to communicate closely with each other. We used status conference calls daily to keep the overall RFI response team informed. We conducted separate standup conference calls to augment the Mural tool and the Sprint.ly tool we used for design and development to minimize the impact on the delivery team.
+We used a variety of tools and techniques to communicate closely with each other. We used status conference calls daily to keep the overall RFI response team informed. We conducted separate standup conference calls to augment the Mural tool and the Sprintly tool we used for design/development/project management to minimize the impact on the delivery team. To view a screenshot of the Sprintly tool usage, please go [here](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/sprintly-images/Sprintly%20-%20060816am.jpg).
 
 **Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners**
 
