@@ -7,15 +7,16 @@ We used Google Materials to guide the visual language and style of the app. For 
 
 **Use the design style guide consistently for related digital services**
 
-The design was focused on mobile first and the desktop version matches this style to maintain consistency across platforms.
+The design was focused on mobile first and the desktop version matches this style to maintain consistency across platforms. See one of our early user interface design sketches [here](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/design-sketches/CHHS%20Mocks%20v1.pdf).
+
 
 **Give users clear information about where they are in each step of the process**
 
-The navigation bar is used as a way finder by using color changes. We also added labels to tie the icon to a named location.
+The navigation bar is used as a way finder by using color changes. We also added labels to tie the icon to a named location. See one of our more advanced design mock-ups [here](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/design-sketches/CHHS%20Mocks%20v2.0.pdf).
 
 **Follow accessibility best practices to ensure all people can use the service**
 
-High contrast colors and a small color palette are used to maintain accessibility.
+High contrast colors and a small color palette are used to maintain accessibility. See some more advanced design mock-ups [here](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/design-sketches/CHHS%20Mocks%20v2.3.pdf).
 
 **Provide users with a way to exit and return later to complete the process**
 
