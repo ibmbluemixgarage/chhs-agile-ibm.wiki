@@ -2,7 +2,7 @@
 
 **Member(s) of the team have experience building popular, high-traffic digital services**
 
-The members of the prototype team collectively have over 50 years of experience building enterprise grade high-traffic digital systems.
+The [members of the prototype team](https://github.com/ibmbluemixgarage/chhs-agile-ibm/blob/master/supporting-evidence/mural-images/Project%20Team%20Personas.jpg) collectively have over 50 years of experience building enterprise grade high-traffic digital systems.
 
 **Member(s) of the team have experience designing mobile and web applications**
 
@@ -10,7 +10,7 @@ The members of the prototype team collectively have over 15 years of experience 
 
 **Member(s) of the team have experience using automated testing frameworks**
 
-This is evidenced by the use of Jasmine and Karma frameworks.
+This is evidenced by the use of [Jasmine](http://jasmine.github.io/2.0/introduction.html) and [Karma](https://karma-runner.github.io/0.13/intro/how-it-works.html) frameworks.
 
 **Member(s) of the team have experience with modern development and operations (DevOps) techniques like continuous integration and continuous deployment**
 
