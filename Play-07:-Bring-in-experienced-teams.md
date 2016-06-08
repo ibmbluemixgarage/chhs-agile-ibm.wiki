@@ -14,7 +14,7 @@ This is evidenced by the use of [Jasmine](http://jasmine.github.io/2.0/introduct
 
 **Member(s) of the team have experience with modern development and operations (DevOps) techniques like continuous integration and continuous deployment**
 
-This is evidenced by the use of modern technologies such as Node.js, AngularJS, and others used for the prototype as well as the Bluemix DevOps pipeline used for continuous integration and deployment.
+This is evidenced by the use of modern technologies such as Node.js, AngularJS, and others used for the prototype as well as the [Bluemix DevOps](https://hub.jazz.net/) pipeline used for continuous integration and deployment.
 
 **Member(s) of the team have experience securing digital services**
 
