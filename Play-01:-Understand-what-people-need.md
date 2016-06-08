@@ -1,7 +1,10 @@
 ## Checklist
 **Early in the project, spend time with current and prospective users of the service**
 
-Given the limited scope of this prototype we enlisted IBM Subject Matter Experts in the Social Services realm to act as current and prospective users. We involved them, as we will your users, from Day 1 to help develop the use case and build user stories.
+Given the limited scope of this prototype we enlisted IBM Subject Matter Experts in the Social Services realm to act as current and prospective users. We involved them, as we will your users, from Day 1 to help develop the use case and build user personas/stories. Please see:
+* [Rachel's Persona](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Personas%20-%20Rachel%20%28Mom%29.jpg)
+* [Molly's Persona](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Personas%20-%20Molly%20%28Daughter%29.jpg)
+* [Francis' Persona](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/mural-images/Personas%20-%20Francis%20%28Case%20Worker%29.jpg)
 
 **Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent**
 
