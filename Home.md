@@ -8,4 +8,6 @@ To navigate to a particular play and our response thereto, please use the sideba
 
 To view all the supplemental artifacts we produced which document our collaboration, design and coding efforts in building this prototype, please feel free to click on the "code" tab in the navigation bar, then on the "supporting-evidence" folder (directory) and its related sub-folders.
 
+NOTE: When viewing an image, you can click on the "raw" icon !["raw" button](https://github.com/ibmbluemixgarage/angular-healthcare/blob/master/supporting-evidence/RawButton.jpg) in the upper right hand corner to see a larger version of the image being viewed.
+
 Thank you for reviewing our work.
