@@ -81,8 +81,8 @@ For more information on open source in Bluemix and the Open Cloud at IBM, see:
 ## Key Questions
 **What is your development stack and why did you choose it?**
 
-We used Node.js, AngularJS, Angular Material, HTML5, CSS3, Github, Karma and Jasmine.
-We chose that stack to comply with the RFI requirments for agile development and to develop "mobile first" while also allowing for PC browser usage with a common "look and feel" for the app.
+We used Node.js, AngularJS, Angular Materials, HTML5, CSS3, Github, Karma and Jasmine.
+We chose that stack to comply with the RFI requirments for agile development and to develop "mobile first" while also allowing for PC browser usage with a common "look and feel" for the app. We focused on the open Android platform and our CSS front-end framework, Angular Materials, follows Google's Material Design specifications.
 
 **Which databases are you using and why did you choose them?**
 
