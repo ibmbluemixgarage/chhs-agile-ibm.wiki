@@ -81,6 +81,13 @@ For more information on open source in Bluemix and the Open Cloud at IBM, see:
 ## Key Questions
 **What is your development stack and why did you choose it?**
 
+We used Node.js, AngularJS, Angular Material, HTML5, CSS3, Github, Karma and Jasmine.
+We chose that stack to comply with the RFI requirments for agile development and to develop "mobile first" while also allowing for PC browser usage with a common "look and feel" for the app.
+
 **Which databases are you using and why did you choose them?**
 
-**How long does it take for a new team member to start developing?** 
+For this prototype, no database was needed, as local browser storage provided enough capability. In a production environment, we would use a relational database such as PostgreSQL or a noSQL DB such as CouchDB.
+ 
+**How long does it take for a new team member to start developing?**
+
+Since the IBM Bluemix Garage method employs the "pair-programming" concept, a new team member can start developing immediately.
