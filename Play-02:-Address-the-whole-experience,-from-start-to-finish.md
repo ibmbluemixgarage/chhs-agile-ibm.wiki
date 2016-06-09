@@ -1,5 +1,5 @@
 ## Comment
-The scope of this play extends far beyond the scope of the prototype. In a “real-life” engagement, the IBM [Bluemix Garage](https://github.com/ibmbluemixgarage/chhs-agile-ibm/blob/master/supporting-evidence/bluemix-garage/SFGarageOverviewV2.0.pdf) approach calls for an IBM Design Thinking workshop to understand the use case and target users, define business hypotheses, and a minimum viable product (MVP) scope.
+The scope of this play extends far beyond the scope of the prototype. In a “real-life” engagement, the IBM Bluemix Garage approach calls for an IBM Design Thinking workshop to understand the use case and target users, define business hypotheses, and a minimum viable product (MVP) scope.
 
 All the elements of this play are addressed in a Design Thinking workshop.
 For more information, see: 
